@@ -1,0 +1,12 @@
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Form elements */
+input,
+button {
+  margin-top: 8px;
+  padding: 8px;
+}
