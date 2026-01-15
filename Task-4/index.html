@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="styles.css" rel="stylesheet">
+  <title>Task 4 - Refactored Calculator</title>
+</head>
+<body>
+  <h1>Total Cost Calculator (With Discount)</h1>
+
+  <!-- Cost calculation inputs -->
+  <input type="number" id="price" placeholder="Price">
+  <input type="number" id="quantity" placeholder="Quantity">
+  <input type="number" id="taxRate" placeholder="Tax Rate">
+
+  <!-- New optional discount input -->
+  <input type="number" id="discount" placeholder="Discount (optional)">
+
+  <!-- Trigger calculation -->
+  <button onclick="calculate()">Calculate</button>
+
+  <!-- Display result -->
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
